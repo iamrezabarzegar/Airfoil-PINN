@@ -16,7 +16,7 @@ There is no CSS framework and no component library: one stylesheet, `src/styles/
 
 ## Tokens and themes
 
-Dark is the base theme and `body.light` overrides every token, so switching theme is one class on `<body>`. Component rules use tokens only.
+Dark is the base theme and `body.light` overrides every color and shadow token, so switching theme is one class on `<body>`. Fonts, easing curves and `--slide-from` are not theme tokens; `body.lang-fa` sets the Persian fonts and offset. Component rules use tokens only.
 
 ```css
 :root {
