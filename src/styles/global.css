@@ -2175,6 +2175,7 @@ body.lang-fa .colorbar-note {
 
 .colorbar-ticks {
   display: flex;
+  direction: ltr;
   justify-content: space-between;
   margin-top: 6px;
   font-family: var(--font-mono);
