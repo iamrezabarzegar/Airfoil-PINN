@@ -36,9 +36,6 @@ pnpm-debug.log*
 *.swp
 *.swo
 
-# --- Claude Code local tooling ---
-.claude/
-
 # --- OS junk (this folder lives inside OneDrive) ---
 .DS_Store
 Thumbs.db
