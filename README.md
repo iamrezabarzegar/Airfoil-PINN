@@ -16,6 +16,22 @@ An airfoil simulator that runs entirely in the browser, in English and Persian. 
 - Export of the operating point as CSV (coefficients, bands and surface pressure) or of the field as PNG.
 - Full Persian interface with right-to-left layout and Persian digits; dark and light themes. Both choices are kept in local storage.
 
+## Screens
+
+<img src="docs/images/welcome-screen.png" alt="Welcome screen in the dark theme with an animated airfoil drawing and buttons for Persian and English" width="49%"> <img src="docs/images/airfoil-choice.png" alt="Airfoil choice screen in grid view with the four sections NACA 0012, NACA 4412, RAE 2822 and Eppler E387" width="49%">
+
+*Left: the welcome screen, where the language and theme are chosen. Right: the four sections in grid view.*
+
+<img src="docs/images/section-reader.png" alt="Reader panel for NACA 4412 explaining the four-digit naming and showing m = 0.04, p = 0.40 and t = 0.12" width="49%"> <img src="docs/images/velocity-field-12deg.png" alt="Workspace for NACA 4412 at 12 degrees with the velocity field and moving particles; lift coefficient 1.808 and a warning that stall is 2.5 degrees away" width="49%">
+
+*Left: the reader for NACA 4412. Right: the velocity field of NACA 4412 at 12° and Re = 3.0 × 10⁶, where the app reports a lift coefficient of 1.808, a drag coefficient of 0.0592 and 2.5° left before its predicted stall.*
+
+<img src="docs/images/compare-mode.png" alt="Compare mode with the velocity fields of NACA 4412 and NACA 0012 side by side at the same angle and Reynolds number" width="49%"> <img src="docs/images/persian-light-workspace.png" alt="Persian interface in the light theme, right to left, showing the workspace for Eppler E387 with Persian digits" width="49%">
+
+*Left: compare mode, NACA 4412 against NACA 0012 under the same conditions. Right: the Persian interface in the light theme, laid out right to left with Persian digits (Eppler E387 at 6°).*
+
+These captures come from the production build served locally on 11 December 2026.
+
 ## What is computed, and how well
 
 | Quantity | Source |
@@ -45,7 +61,7 @@ The dev server runs at http://localhost:5178. The port is fixed in `vite.config.
 | `npm run preview` | Serves the built `dist/` |
 | `npm run typecheck` | Type-checks without emitting |
 
-On 1 December 2026 I ran `npm ci`, `npm run typecheck`, `npm run build` and `vite preview` with Node 22; all passed, and I went through the three screens in both languages in Chrome.
+On 1 December 2026 I ran `npm ci`, `npm run typecheck`, `npm run build` and `vite preview` with Node 22; all passed, and I went through the three screens in both languages in Chrome. On 11 December 2026 I repeated `npm ci`, `npm run typecheck` and `npm run build` with Node 22.23; all passed, and the screenshots above come from that build.
 
 ## Layout
 
@@ -84,6 +100,10 @@ There are no automated tests. `npm run build` type-checks the whole project.
 ## Report
 
 The full report, with the method, the verification and the screenshots, is in [docs/Airfoil-PINN - Project Report.pdf](docs/Airfoil-PINN%20-%20Project%20Report.pdf) (Word version alongside).
+
+## License
+
+This project is released under the MIT License. See [LICENSE](LICENSE).
 
 ## Author
 
