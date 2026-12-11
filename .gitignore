@@ -36,7 +36,7 @@ pnpm-debug.log*
 *.swp
 *.swo
 
-# --- OS junk (this folder lives inside OneDrive) ---
+# --- OS junk (this folder lives in a cloud-synced folder) ---
 .DS_Store
 Thumbs.db
 ehthumbs.db
